@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Denver Hanz Ollica — Portfolio</title>
+  <meta name="description" content="Minimal personal portfolio" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%91%A4%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="bg-shapes" aria-hidden="true">
+    <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g1" x1="0%" x2="100%" y1="0%" y2="100%">
+          <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18"/>
+          <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.12"/>
+        </linearGradient>
+        <linearGradient id="g2" x1="0%" x2="100%" y1="0%" y2="100%">
+          <stop offset="0%" stop-color="#ffd6a5" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="#fbcfe8" stop-opacity="0.09"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Geometric composition: rotated square, triangle, grid, and accent dots -->
+      <g class="geo" fill="none" stroke-width="1">
+        <rect class="shape shape-square" x="760" y="60" width="320" height="320" rx="20" fill="url(#g1)" opacity="0.12" transform="rotate(14 920 220)" />
+
+        <polygon class="shape shape-tri" points="170,650 360,360 10,380" fill="url(#g2)" opacity="0.14" />
+
+        <g class="shape shape-grid" opacity="0.06" stroke="url(#g1)">
+          <!-- thin grid lines for geometry texture -->
+          <path d="M30 140 L500 140 M30 180 L500 180 M30 220 L500 220 M30 260 L500 260" stroke-width="1" stroke-linecap="round" />
+          <path d="M520 560 L1120 560 M520 520 L1120 520 M520 480 L1120 480" stroke-width="1" stroke-linecap="round" />
+        </g>
+
+        <circle class="shape shape-dot" cx="620" cy="300" r="8" fill="#fff" opacity="0.12" />
+        <circle class="shape shape-dot2" cx="240" cy="160" r="5" fill="#fff" opacity="0.09" />
+
+        <!-- extra geometric accents -->
+        <polygon class="shape shape-penta" points="980,560 1020,500 1060,560 1040,610 1000,610" fill="url(#g2)" opacity="0.08" />
+        <polygon class="shape shape-hex" points="120,100 160,80 200,100 200,140 160,160 120,140" fill="url(#g1)" opacity="0.07" />
+        <g class="shape shape-lines" stroke="url(#g2)" opacity="0.07">
+          <path d="M880 80 L980 160" stroke-width="2" stroke-linecap="round" />
+          <path d="M920 40 L1020 120" stroke-width="2" stroke-linecap="round" />
+        </g>
+      </g>
+    </svg>
+  </div>
+  <button id="theme-toggle" aria-label="Toggle theme">🌓</button>
+  <main class="container">
+    <nav class="topnav" aria-label="Primary">
+      <a class="logo" href="#" aria-label="Home">
+        <img src="IMAGES/logo.png" class="site-logo" />
+      </a>
+      <button id="menu-toggle" class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle menu">☰</button>
+      <div id="primary-navigation" class="nav-links">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#testimonials">Testimonials</a>
+        <a class="nav-link" href="Denver Hanz Ollica.pdf" download>Download CV</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link ghost" href="https://hanzroblesexe" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="headline">
+        <img class="avatar" src="IMAGES/1682489281487~2 (1).jpg" alt="Your photo" width="140" height="140" />
+        <div class="headline-text">
+          <h1 class="name">Denver Hanz Ollica</h1>
+          <p class="tagline">Designer & developer — building tidy, accessible interfaces.</p>
+          <p class="links">
+            <a class="btn" href="#projects">Projects</a>
+            <a class="btn" href="Denver Hanz Ollica.pdf" download>Download CV</a>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section id="projects" class="section">
+      <h2>MY WORKS</h2>
+      <div class="grid projects-grid">
+
+        <article class="card project">
+          <h3 class="project-title">Brew Haven Coffee Shop</h3>
+          <p class="project-desc">A website showcasing Brew Haven Coffee Shop’s menu, ambiance, and special offers.</p>
+          <ul class="project-meta">
+            <li><strong>Tools:</strong> Canva, Photoshop</li>
+          </ul>
+          <div class="project-process">
+            <div class="process-img">Final</div>
+          </div>
+          <p class="project-actions"><a class="link" href="#" data-project-image="brew haven/1.png" data-project-title="Brew Haven Cafe design">View</a></p>
+        </article>
+
+        <article class="card project">
+          <h3 class="project-title">Personalize Booking System</h3>
+          <p class="project-desc">Designs and UI mockups for a personalized booking system for tutors and learners.</p>
+          <ul class="project-meta">
+            <li><strong>Tools:</strong> Figma, VS Code</li>
+          </ul>
+          <div class="project-process">
+            <div class="process-img">Deployed</div>
+          </div>
+          <p class="project-actions"><a class="link" href="#" data-project-image="bookingsystem/1.png" data-project-title="Personalize Booking System">View</a></p>
+        </article>
+
+        <article class="card project">
+          <h3 class="project-title">Wadhwani</h3>
+          <p class="project-desc">This showcase highlights my Wadhwani Skill Certificate achievements and industry-ready competencies gained.</p>
+          <div class="project-process">
+            <div class="process-img">Practical</div>
+            <div class="process-img">Certification</div>
+          </div>
+          <p class="project-actions"><a class="link" href="#" data-project-pdfs="wadhani/wadhwani-certificate-1.pdf,wadhani/wadhwani-certificate-2.pdf,wadhani/wadhwani-certificate-3.pdf,wadhani/wadhwani-certificate-4.pdf,wadhani/wadhwani-certificate-5.pdf,wadhani/wadhwani-certificate-6.pdf,wadhani/wadhwani-certificate-7.pdf" data-project-title="Wadhwani Skills Certificates">View</a></p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="about-bio card">
+          <h3>Brief bio</h3>
+          <p>Hello! I'm Denver Hanz Ollica, a graphics design student focused on creating clear, effective visual communication. I'm inspired by storytelling, typography, and the small details that make a design feel intentional.</p>
+          <h4>Experience</h4>
+          <p>I am currently part of the Church Media Team and have experience in IT support, digital and graphic design, and media production tasks such as camera operation, livestream management, and content editing.</p>
+        </div>
+        <div class="about-philosophy card">
+          <h3>Design philosophy & skills</h3>
+          <p>I emphasize readability, color harmony, and practical layouts that scale across print and digital. I enjoy iterating quickly and using tools like Canva, Figma, and Adobe Creative Suite.</p>
+          <ul class="skill-list">
+            <li>Typography & layout</li>
+            <li>Color studies & branding</li>
+            <li>Image editing & composition</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:you@example.com">drollica@ccc.edu.ph</a></p>
+      <p>Resume: <a href="Denver Hanz Ollica.pdf" download>Download (PDF)</a></p>
+
+      <div class="contact-wrap">
+        <form id="contact-form" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send message</button>
+          </div>
+        </form>
+        <div class="contact-social">
+          <h4>Social</h4>
+          <p class="social-links">
+            <a class="social social-facebook" href="https://www.facebook.com/Denverhanz.me" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img class="social-icon" src="IMAGES/facebook.png" alt="Facebook" /> Denver Hanz Ollica
+            </a>
+            <a class="social social-instagram" href="https://www.instagram.com/rl.hnz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <img class="social-icon" src="IMAGES/instagram.png" alt="Instagram" /> denver.hnz
+            </a>
+            <a class="social social-linkedin" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img class="social-icon" src="IMAGES/linkedin.png" alt="LinkedIn" /> LinkedIn
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <p class="section-desc">Technical tools and soft skills</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>Technical</h4>
+          <ul>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+            <li>Figma</li>
+            <li>Canva</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h4>Soft skills</h4>
+          <ul>
+            <li>Creativity</li>
+            <li>Time management</li>
+            <li>Communication</li>
+            <li>Attention to detail</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h4>Process</h4>
+          <ul>
+            <li>Research & moodboards</li>
+            <li>Sketches & wireframes</li>
+            <li>Prototyping & feedback</li>
+            <li>Final production</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <h2>Testimonials</h2>
+      <p class="section-desc">Feedback from classmates and teachers.</p>
+      <div class="grid">
+        <article class="card testimonial">
+          <p class="quote">"Denver's poster work clearly improved our campaign engagement — thoughtful layout and strong hierarchy."</p>
+          <p class="cite">— Teacher, WEB DEV 2024</p>
+        </article>
+        <article class="card testimonial">
+          <p class="quote">"Fast iteration and a great eye for color. Reliable collaborator."</p>
+          <p class="cite">— Classmate</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> HANZ EXE — Your Minimalist UI Developer</small>
+    </footer>
+  </main>
+
+  <div id="project-modal" class="project-modal" aria-hidden="true">
+    <div class="project-modal__backdrop" data-close-modal></div>
+    <figure class="project-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="project-modal-caption">
+      <button type="button" class="project-modal__nav project-modal__nav--prev" aria-label="Previous certificate" data-modal-prev>&lsaquo;</button>
+      <button type="button" class="project-modal__nav project-modal__nav--next" aria-label="Next certificate" data-modal-next>&rsaquo;</button>
+      <button type="button" class="project-modal__close" aria-label="Close preview" data-close-modal>&times;</button>
+      <img id="project-modal-img" class="project-modal__image" src="" alt="Project preview">
+      <iframe id="project-modal-pdf" class="project-modal__pdf" title="PDF project preview"></iframe>
+      <div id="project-modal-pagination" class="project-modal__pagination" aria-live="polite"></div>
+      <figcaption id="project-modal-caption" class="project-modal__caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
